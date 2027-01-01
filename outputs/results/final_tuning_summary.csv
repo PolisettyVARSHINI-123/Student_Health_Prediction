@@ -1,0 +1,9 @@
+Metric,Value
+Best Model,Gradient Boosting Regressor
+Number of Configurations,10
+Cross-Validation Folds,3
+Weighted MAE,0.9893
+Weighted RMSE,1.1949
+Weighted R2,0.1341
+Baseline Weighted RMSE,1.2919
+RMSE Improvement (%),7.51
